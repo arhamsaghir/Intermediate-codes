@@ -6,7 +6,7 @@ public class BinarySearchExample {
         int high = arr.length - 1;
 
         while (low <= high) {
-            int mid = (low + high) / 2;
+            int mid = (low + high) >>> 1;
 
             if (arr[mid] == target) {
                 return mid; // Target found
